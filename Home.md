@@ -1,5 +1,6 @@
 # System Requirements
 python, pip (for ruff, etc.)
+
 npm (for pyright)
 
 # Deployment
