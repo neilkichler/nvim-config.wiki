@@ -1,4 +1,8 @@
 # System Requirements
+## Installing Neovim
+See https://github.com/neovim/neovim/blob/master/INSTALL.md
+
+## Installing Mason dependency managers
 python, pip (for ruff, etc.)
 
 npm (for pyright)
