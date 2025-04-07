@@ -1,3 +1,7 @@
+# System Requirements
+python, pip (for ruff, etc.)
+npm (for pyright)
+
 # Deployment
 ## Unix-like
 The default configuration location is: `~/.config/nvim`.
